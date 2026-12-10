@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neogeniuz.github.io/sitemap.xml
